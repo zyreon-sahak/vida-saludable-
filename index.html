@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hábitos que cambian vidas</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f7f2;
+      color: #1f2d2b;
+      line-height: 1.7;
+    }
+
+    header {
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(7, 35, 27, 0.78), rgba(7, 35, 27, 0.78)),
+        url("https://images.unsplash.com/photo-1490645935967-10de6ba17061");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero {
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: 68px;
+      margin-bottom: 20px;
+      letter-spacing: -2px;
+    }
+
+    .hero p {
+      font-size: 23px;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      background: #9ccc65;
+      color: #102015;
+      padding: 16px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #c5e1a5;
+      transform: scale(1.05);
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: white;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #1b5e20;
+      text-decoration: none;
+      margin: 0 13px;
+      font-weight: 700;
+    }
+
+    nav a:hover {
+      color: #689f38;
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 85px 10%;
+    }
+
+    .claro {
+      background: white;
+    }
+
+    .suave {
+      background: #eef7ea;
+    }
+
+    .oscuro {
+      background: #16382f;
+      color: white;
+    }
+
+    h2 {
+      font-size: 43px;
+      margin-bottom: 25px;
+      color: #2e7d32;
+    }
+
+    .oscuro h2 {
+      color: #b9f6ca;
+    }
+
+    h3 {
+      color: #2e7d32;
+      font-size: 25px;
+    }
+
+    .oscuro h3 {
+      color: #2e7d32;
+    }
+
+    .intro {
+      font-size: 20px;
+      max-width: 950px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 24px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    }
+
+    .oscuro .card {
+      color: #1f2d2b;
+    }
+
+    .habito {
+      border-left: 7px solid #8bc34a;
+    }
+
+    .numero {
+      font-size: 44px;
+      font-weight: bold;
+      color: #689f38;
+    }
+
+    .bloque {
+      background: #e8f5e9;
+      padding: 30px;
+      border-radius: 25px;
+      margin-top: 30px;
+      border-left: 8px solid #43a047;
+    }
+
+    .frase {
+      font-size: 24px;
+      font-style: italic;
+      background: #dcedc8;
+      padding: 30px;
+      border-radius: 22px;
+      margin-top: 30px;
+      color: #1b3d2f;
+    }
+
+    a {
+      color: #2e7d32;
+      font-weight: bold;
+    }
+
+    .oscuro a {
+      color: #c8e6c9;
+    }
+
+    footer {
+      background: #0b241d;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer a {
+      color: #c8e6c9;
+    }
+
+    @media (max-width: 700px) {
+      .hero h1 {
+        font-size: 45px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
+      }
+
+      section {
+        padding: 60px 7%;
+      }
+
+      h2 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header id="inicio">
+  <div class="hero">
+    <h1>Hábitos que cambian vidas</h1>
+    <p>
+      Descubre cómo las pequeñas decisiones diarias pueden influir en tu bienestar,
+      tu energía y tu calidad de vida.
+    </p>
+    <a href="#habitos-saludables" class="btn">Explorar contenido</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#habitos-saludables">Inicio</a>
+  <a href="#importancia">Importancia</a>
+  <a href="#alimentacion">Alimentación</a>
+  <a href="#actividad">Actividad física</a>
+  <a href="#descanso">Descanso</a>
+  <a href="#salud-mental">Salud mental</a>
+  <a href="#reto">Reto</a>
+  <a href="#recursos">Recursos</a>
+</nav>
+
+<section id="habitos-saludables" class="claro">
+  <h2>¿Qué son los hábitos saludables?</h2>
+
+  <p class="intro">
+    Los hábitos saludables son conductas y acciones que realizamos de forma constante
+    para cuidar nuestro bienestar físico, mental y social. Estos hábitos forman parte
+    de la vida cotidiana y pueden influir de manera significativa en la calidad de vida
+    de las personas.
+  </p>
+
+  <p>
+    Aunque muchas veces se relacionan únicamente con la alimentación o el ejercicio,
+    los hábitos saludables abarcan muchos otros aspectos importantes, como el descanso,
+    la hidratación, la higiene personal, la salud mental, la organización del tiempo y
+    la prevención de enfermedades.
+  </p>
+
+  <p>
+    Desarrollar hábitos saludables no significa cambiar completamente la vida de un día
+    para otro. En realidad, consiste en adoptar pequeñas acciones que puedan mantenerse
+    con el paso del tiempo. Estas acciones, cuando se practican de forma constante,
+    contribuyen al buen funcionamiento del cuerpo y de la mente.
+  </p>
+
+  <div class="frase">
+    “Una vida saludable se construye mediante decisiones cotidianas que favorecen el bienestar integral.”
+  </div>
+</section>
+
+<section id="importancia" class="suave">
+  <h2>La importancia de los hábitos en la vida cotidiana</h2>
+
+  <p>
+    La salud no depende únicamente de la ausencia de enfermedades. También está relacionada
+    con la energía, el estado de ánimo, la capacidad de concentración, la calidad del sueño,
+    las relaciones sociales y la manera en que una persona enfrenta sus actividades diarias.
+  </p>
+
+  <p>
+    Cuando los hábitos poco saludables se repiten durante mucho tiempo, pueden afectar el
+    rendimiento físico y mental. Dormir pocas horas, consumir alimentos con bajo valor
+    nutricional, permanecer mucho tiempo sentado o no atender el estrés son conductas que
+    pueden tener consecuencias negativas a corto y largo plazo.
+  </p>
+
+  <p>
+    En cambio, los hábitos saludables ayudan a prevenir enfermedades, mejorar el aprendizaje,
+    fortalecer el sistema inmunológico, aumentar la energía y favorecer una mayor estabilidad
+    emocional. Por esta razón, promover una vida saludable es importante en todas las etapas
+    de la vida.
+  </p>
+
+  <div class="bloque">
+    <h3>Bienestar integral</h3>
+    <p>
+      El bienestar integral considera la salud física, mental y social como partes relacionadas
+      de una misma realidad. Cuidar el cuerpo también favorece la mente, y cuidar la mente
+      puede influir positivamente en el cuerpo.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="numero">01</div>
+      <h3>Prevención</h3>
+      <p>
+        Los hábitos saludables ayudan a reducir el riesgo de enfermedades y favorecen una mejor
+        calidad de vida a largo plazo.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="numero">02</div>
+      <h3>Energía diaria</h3>
+      <p>
+        Dormir bien, alimentarse de forma adecuada y mantenerse activo contribuye a tener mayor
+        energía durante el día.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="numero">03</div>
+      <h3>Concentración</h3>
+      <p>
+        El descanso, la alimentación y la hidratación influyen en la memoria, la atención y el
+        desempeño académico o laboral.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="alimentacion" class="claro">
+  <h2>Alimentación saludable</h2>
+
+  <p class="intro">
+    La alimentación saludable es uno de los pilares principales del bienestar. A través
+    de los alimentos, el organismo obtiene la energía y los nutrientes necesarios para
+    realizar sus funciones básicas.
+  </p>
+
+  <p>
+    Una dieta equilibrada debe incluir alimentos variados, como frutas, verduras, cereales,
+    leguminosas, proteínas y grasas saludables. Cada grupo de alimentos aporta elementos
+    necesarios para el cuerpo. Las frutas y verduras proporcionan vitaminas, minerales y fibra;
+    los cereales aportan energía; las proteínas contribuyen a la formación y reparación de
+    tejidos; y las grasas saludables participan en funciones hormonales y cerebrales.
+  </p>
+
+  <p>
+    Comer de forma saludable no significa eliminar por completo ciertos alimentos, sino
+    aprender a consumirlos con moderación y equilibrio. También implica reconocer la importancia
+    de mantener horarios adecuados, evitar excesos y preferir alimentos frescos o preparados
+    de manera sencilla.
+  </p>
+
+  <p>
+    El consumo frecuente de productos ultraprocesados, bebidas azucaradas y alimentos con alto
+    contenido de grasas saturadas puede afectar la salud. Por ello, es recomendable tomar
+    decisiones conscientes al momento de elegir los alimentos.
+  </p>
+
+  <div class="grid">
+    <div class="card habito">
+      <h3>Frutas y verduras</h3>
+      <p>
+        Aportan vitaminas, minerales, antioxidantes y fibra. Su consumo frecuente favorece la
+        digestión y contribuye a la prevención de enfermedades.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Proteínas</h3>
+      <p>
+        Son necesarias para formar y reparar tejidos. Pueden obtenerse de carnes, huevo, lácteos,
+        leguminosas, semillas y otros alimentos.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Cereales y leguminosas</h3>
+      <p>
+        Proporcionan energía y nutrientes importantes. Algunos ejemplos son arroz, avena, maíz,
+        frijol, lenteja y garbanzo.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="actividad" class="oscuro">
+  <h2>Actividad física</h2>
+
+  <p class="intro">
+    La actividad física incluye todos los movimientos corporales que implican gasto de energía.
+    No se limita únicamente al deporte o al ejercicio intenso, también incluye caminar, bailar,
+    subir escaleras, andar en bicicleta o realizar actividades recreativas activas.
+  </p>
+
+  <p>
+    Mantenerse físicamente activo favorece el buen funcionamiento del sistema cardiovascular,
+    fortalece músculos y huesos, mejora la respiración y ayuda a conservar un peso saludable.
+    Además, la actividad física puede contribuir al bienestar emocional, ya que ayuda a reducir
+    el estrés y mejorar el estado de ánimo.
+  </p>
+
+  <p>
+    Para obtener beneficios, no es necesario comenzar con rutinas complejas. Es recomendable
+    iniciar con actividades moderadas y aumentar gradualmente la duración o intensidad. Lo más
+    importante es la constancia y la elección de actividades que puedan disfrutarse y mantenerse
+    con el tiempo.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Movimiento diario</h3>
+      <p>
+        Caminar, subir escaleras o realizar pausas activas durante el día ayuda a disminuir el
+        sedentarismo.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Ejercicio moderado</h3>
+      <p>
+        Actividades como trotar, nadar, bailar o andar en bicicleta fortalecen el cuerpo y mejoran
+        la resistencia.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Constancia</h3>
+      <p>
+        La práctica regular es más importante que realizar esfuerzos intensos de manera ocasional.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="descanso" class="claro">
+  <h2>Descanso y sueño</h2>
+
+  <p class="intro">
+    El sueño es un proceso biológico indispensable para la recuperación física y mental.
+    Durante el descanso, el organismo realiza funciones importantes relacionadas con la memoria,
+    el aprendizaje, la reparación de tejidos y la regulación hormonal.
+  </p>
+
+  <p>
+    Dormir lo suficiente favorece la concentración, el estado de ánimo y el rendimiento diario.
+    Por el contrario, la falta de sueño puede provocar cansancio, irritabilidad, dificultad para
+    concentrarse y menor capacidad para realizar actividades escolares o laborales.
+  </p>
+
+  <p>
+    Para mejorar la calidad del sueño es recomendable mantener horarios regulares, evitar el uso
+    excesivo de pantallas antes de dormir, crear un ambiente tranquilo y procurar una rutina que
+    favorezca la relajación. El descanso adecuado debe considerarse una parte esencial de la salud.
+  </p>
+
+  <div class="bloque">
+    <h3>Hábitos para mejorar el descanso</h3>
+    <p>
+      Dormir y despertar a horarios similares, reducir el consumo de cafeína por la tarde, evitar
+      cenas pesadas y mantener el dormitorio en condiciones adecuadas puede favorecer un sueño de
+      mejor calidad.
+    </p>
+  </div>
+</section>
+
+<section id="salud-mental" class="suave">
+  <h2>Salud mental y bienestar emocional</h2>
+
+  <p class="intro">
+    La salud mental es una parte fundamental del bienestar integral. Influye en la manera en que
+    las personas piensan, sienten, aprenden, toman decisiones y se relacionan con los demás.
+  </p>
+
+  <p>
+    Cuidar la salud mental implica reconocer las emociones, expresar lo que se siente, buscar apoyo
+    cuando sea necesario y desarrollar estrategias para manejar el estrés. También incluye descansar,
+    establecer límites, organizar actividades y realizar acciones que favorezcan la tranquilidad.
+  </p>
+
+  <p>
+    El bienestar emocional no significa estar feliz todo el tiempo, sino contar con herramientas
+    para enfrentar los desafíos cotidianos de forma saludable. Hablar con personas de confianza,
+    practicar actividades recreativas, escribir, escuchar música o pedir apoyo profesional son
+    acciones que pueden contribuir al cuidado de la salud mental.
+  </p>
+
+  <div class="grid">
+    <div class="card habito">
+      <h3>Reconocer emociones</h3>
+      <p>
+        Identificar lo que se siente permite comprender mejor las reacciones personales y tomar
+        mejores decisiones.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Buscar apoyo</h3>
+      <p>
+        Hablar con familiares, amistades, docentes o profesionales puede ayudar a enfrentar
+        situaciones difíciles.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Organizar el tiempo</h3>
+      <p>
+        Planificar actividades reduce la sensación de presión y favorece un mejor equilibrio
+        entre responsabilidades y descanso.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="hidratacion" class="claro">
+  <h2>Hidratación e higiene personal</h2>
+
+  <p class="intro">
+    La hidratación y la higiene personal son hábitos básicos que contribuyen al mantenimiento
+    de la salud. Aunque suelen considerarse acciones simples, tienen una función importante en
+    la prevención de enfermedades y en el funcionamiento adecuado del organismo.
+  </p>
+
+  <p>
+    El agua participa en procesos esenciales como la regulación de la temperatura corporal, el
+    transporte de nutrientes y la eliminación de desechos. Por ello, es importante beber agua
+    durante el día y evitar sustituirla constantemente por bebidas azucaradas.
+  </p>
+
+  <p>
+    La higiene personal también cumple una función preventiva. Lavarse las manos, bañarse,
+    cepillarse los dientes y mantener limpios los espacios personales ayuda a disminuir el riesgo
+    de infecciones y favorece una convivencia saludable.
+  </p>
+
+  <div class="grid">
+    <div class="card habito">
+      <h3>Beber agua</h3>
+      <p>
+        Mantener una hidratación adecuada favorece el funcionamiento del cuerpo y ayuda a conservar
+        la energía durante el día.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Lavado de manos</h3>
+      <p>
+        Lavarse las manos correctamente ayuda a prevenir la transmisión de microorganismos y
+        enfermedades.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Salud bucal</h3>
+      <p>
+        Cepillarse los dientes y acudir a revisiones dentales contribuye a prevenir problemas
+        bucales y mejorar la salud general.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="habitos-sostenibles" class="oscuro">
+  <h2>Construcción de hábitos sostenibles</h2>
+
+  <p class="intro">
+    Para que un hábito saludable se mantenga con el tiempo, debe ser realista, progresivo y
+    adaptable a la vida de cada persona. Los cambios extremos suelen ser difíciles de sostener,
+    mientras que las acciones pequeñas tienen mayor probabilidad de convertirse en parte de la rutina.
+  </p>
+
+  <p>
+    Una estrategia útil consiste en elegir un hábito específico y practicarlo durante varios días.
+    Por ejemplo, beber más agua, caminar algunos minutos, dormir un poco más temprano o agregar una
+    fruta al desayuno. Cuando una acción se repite de manera constante, se vuelve más fácil integrarla
+    a la vida cotidiana.
+  </p>
+
+  <p>
+    También es importante reconocer los avances, aunque parezcan pequeños. La mejora de la salud es
+    un proceso gradual y requiere paciencia. Cada persona puede avanzar a su propio ritmo, de acuerdo
+    con sus necesidades, posibilidades y contexto.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Elegir un objetivo claro</h3>
+      <p>
+        Es mejor iniciar con una meta concreta, como caminar veinte minutos o beber más agua durante
+        el día.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Avanzar poco a poco</h3>
+      <p>
+        Los cambios graduales son más fáciles de mantener que las transformaciones repentinas.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Evaluar el progreso</h3>
+      <p>
+        Revisar los avances permite identificar qué hábitos funcionan mejor y cuáles necesitan
+        ajustarse.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="reto" class="claro">
+  <h2>Reto saludable de siete días</h2>
+
+  <p class="intro">
+    Este reto propone acciones sencillas para iniciar o fortalecer hábitos saludables. Su objetivo
+    no es lograr cambios inmediatos, sino promover pequeñas prácticas que puedan repetirse con el
+    tiempo.
+  </p>
+
+  <div class="grid">
+    <div class="card habito">
+      <h3>Día 1: Aumentar el consumo de agua</h3>
+      <p>
+        Beber agua durante el día y reducir el consumo de bebidas azucaradas.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Día 2: Caminar veinte minutos</h3>
+      <p>
+        Realizar una caminata ligera o alguna actividad física moderada.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Día 3: Incluir frutas o verduras</h3>
+      <p>
+        Agregar una fruta o verdura extra en alguna comida del día.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Día 4: Mejorar el descanso</h3>
+      <p>
+        Dormir un poco más temprano y reducir el uso de pantallas antes de acostarse.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Día 5: Organizar actividades</h3>
+      <p>
+        Elaborar una lista de pendientes para distribuir mejor el tiempo.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Día 6: Realizar una pausa mental</h3>
+      <p>
+        Dedicar algunos minutos a una actividad relajante, como leer, escuchar música o respirar
+        profundamente.
+      </p>
+    </div>
+
+    <div class="card habito">
+      <h3>Día 7: Repetir el hábito más útil</h3>
+      <p>
+        Identificar qué acción fue más beneficiosa durante la semana y continuar practicándola.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="recursos" class="suave">
+  <h2>Recursos y fuentes de información</h2>
+
+  <p class="intro">
+    Para ampliar la información sobre hábitos saludables, alimentación, actividad física, salud
+    mental y descanso, se pueden consultar fuentes confiables de organismos especializados en salud.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Alimentación saludable</h3>
+      <p>
+        Información sobre la importancia de una dieta equilibrada y sus efectos en la salud.
+      </p>
+      <a href="https://www.who.int/es/news-room/fact-sheets/detail/healthy-diet" target="_blank">
+        Consultar recurso
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Actividad física</h3>
+      <p>
+        Recomendaciones sobre actividad física y reducción del sedentarismo.
+      </p>
+      <a href="https://www.who.int/es/news-room/fact-sheets/detail/physical-activity" target="_blank">
+        Consultar recurso
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Salud mental</h3>
+      <p>
+        Información sobre bienestar emocional, salud mental y apoyo social.
+      </p>
+      <a href="https://www.who.int/es/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank">
+        Consultar recurso
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Sueño y descanso</h3>
+      <p>
+        Información sobre la importancia del sueño para la salud física y mental.
+      </p>
+      <a href="https://www.cdc.gov/sleep/about_sleep/index.html" target="_blank">
+        Consultar recurso
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="claro">
+  <h2>Conclusión</h2>
+
+  <p class="intro">
+    Los hábitos saludables son fundamentales para mantener una buena calidad de vida.
+    Alimentarse de manera equilibrada, realizar actividad física, dormir adecuadamente,
+    cuidar la salud mental, mantenerse hidratado y practicar una buena higiene son acciones
+    que favorecen el bienestar integral.
+  </p>
+
+  <p>
+    No es necesario realizar cambios extremos para mejorar la salud. Las acciones pequeñas,
+    cuando se repiten con constancia, pueden producir beneficios importantes. Cada persona
+    puede comenzar con metas realistas y avanzar poco a poco hacia una vida más saludable.
+  </p>
+
+  <div class="frase">
+    “Cuidar la salud es una inversión diaria en el bienestar presente y futuro.”
+  </div>
+</section>
+
+<footer>
+  <p>Vida y hábitos saludables</p>
+  <p>Pequeñas acciones, grandes cambios 🌱</p>
+  <p><a href="#inicio">Volver al inicio</a></p>
+</footer>
+
+</body>
+</html> 
